@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- HTTPS only everywhere... -->
+    <base-config cleartextTrafficPermitted="false" />
+    <!-- ...except the emulator's link to the local development backend. Remove before release (Phase 7). -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">10.0.2.2</domain>
+    </domain-config>
+</network-security-config>
